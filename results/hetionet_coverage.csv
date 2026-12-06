@@ -1,0 +1,50 @@
+ddxplus_disease,hetionet_disease,symptom_links
+Anemia,anemia,63
+Bronchospasm / acute asthma exacerbation,asthma,26
+HIV (initial infection),acquired immunodeficiency syndrome,24
+Cluster headache,,0
+Spontaneous pneumothorax,,0
+GERD,,0
+Spontaneous rib fracture,,0
+Viral pharyngitis,,0
+Boerhaave,,0
+Myasthenia gravis,,0
+Whooping cough,,0
+Anaphylaxis,,0
+Epiglottitis,,0
+Guillain-Barré syndrome,,0
+Acute laryngitis,,0
+Croup,,0
+Inguinal hernia,,0
+PSVT,,0
+Atrial fibrillation,,0
+Allergic sinusitis,,0
+Bronchiectasis,,0
+Scombroid food poisoning,,0
+Myocarditis,,0
+Larygospasm,,0
+Chagas,,0
+Localized edema,,0
+SLE,,0
+Tuberculosis,,0
+Unstable angina,,0
+Stable angina,,0
+Ebola,,0
+Acute otitis media,,0
+Acute dystonic reactions,,0
+Panic attack,,0
+Bronchitis,,0
+Acute COPD exacerbation / infection,,0
+Pulmonary embolism,,0
+URTI,,0
+Influenza,,0
+Pneumonia,,0
+Acute rhinosinusitis,,0
+Chronic rhinosinusitis,,0
+Bronchiolitis,,0
+Pulmonary neoplasm,,0
+Possible NSTEMI / STEMI,,0
+Sarcoidosis,,0
+Pancreatic neoplasm,,0
+Acute pulmonary edema,,0
+Pericarditis,,0
