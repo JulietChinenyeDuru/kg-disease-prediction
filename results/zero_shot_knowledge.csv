@@ -1,0 +1,5 @@
+knowledge_source,top1,top5
+Random guess,0.0204,0.102
+Most common disease,0.065,
+PrimeKG (no training),0.0591,0.1936
+HSDN (no training),0.1058,0.3493
