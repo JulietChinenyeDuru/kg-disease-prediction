@@ -1,0 +1,8 @@
+setting,model,top1_accuracy,top5_accuracy,macro_f1,epochs,minutes
+full,KG-SymHx without KG (ablation),0.9973,1.0,0.9967,5.0,0.9
+full,KG-SymHx,0.9972,1.0,0.9963,5.0,11.2
+limited,KG-SymHx without KG (ablation),0.8964,0.9966,0.8947,5.0,0.5
+limited,KG-SymHx,0.8977,0.9965,0.8931,5.0,10.6
+limited_5k_train,LogisticRegression,0.8574,0.9877,0.8176,,0.1
+limited_5k_train,KG-SymHx without KG (ablation),0.8256,0.98,0.7925,40.0,0.1
+limited_5k_train,KG-SymHx,0.8335,0.9813,0.8026,40.0,2.3
