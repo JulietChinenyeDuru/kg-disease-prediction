@@ -1,0 +1,50 @@
+ddxplus_disease,icd10,mondo_id,mondo_name,primekg_id,primekg_name,method,name_score,check
+Acute dystonic reactions,G24.02,MONDO:0003441,dystonic disorder,7495_7496_13928_13813_12789_10983_14019_14033_14627_3441_44807,dystonia,ICD-10 via MONDO (parent code),,CHECKED
+Acute laryngitis,J04.0,MONDO:0004777,acute laryngitis,4777,acute laryngitis,ICD-10 via MONDO,,CHECKED
+Acute pulmonary edema,J81.0,MONDO:0006932,pulmonary edema,6932,pulmonary edema,ICD-10 via MONDO (parent code),,CHECKED
+Allergic sinusitis,J30,MONDO:0003014,rhinitis,11786_5324_24332,allergic rhinitis,manual correction,,MANUAL
+Bronchiectasis,J47,MONDO:0004822,bronchiectasis,4822,bronchiectasis,ICD-10 via MONDO,,CHECKED
+Bronchiolitis,j21,MONDO:0020680,acute bronchiolitis,20680,acute bronchiolitis,ICD-10 via MONDO,,CHECKED
+Bronchospasm / acute asthma exacerbation,J45,MONDO:0004979,asthma,4979,asthma,ICD-10 via MONDO,,CHECKED
+Chagas,B57,MONDO:0001444,Chagas disease,1444,Chagas disease,ICD-10 via MONDO,,CHECKED
+Croup,J05.0,MONDO:0005722,croup,5722,croup,ICD-10 via MONDO,,CHECKED
+Ebola,a98.4,MONDO:0005737,Ebola hemorrhagic fever,5737,Ebola hemorrhagic fever,ICD-10 via MONDO,,CHECKED
+Epiglottitis,J05.1,MONDO:0041366,acute epiglottitis,5753_41366,epiglottitis,ICD-10 via MONDO,,CHECKED
+Guillain-Barré syndrome,G61.0,MONDO:0016218,Guillain-Barre syndrome,16218,Guillain-Barre syndrome,ICD-10 via MONDO,,CHECKED
+Myasthenia gravis,G70.0,MONDO:0009688,myasthenia gravis,9688_18325,myasthenia gravis,ICD-10 via MONDO,,CHECKED
+Pancreatic neoplasm,c25,MONDO:0009831,malignant pancreatic neoplasm,9831,malignant pancreatic neoplasm,ICD-10 via MONDO,,CHECKED
+Possible NSTEMI / STEMI,I21,MONDO:0004781,acute myocardial infarction,6652_3678_1090_3672_3673_3676_3677_3679_6803,myocardial infarction,manual correction,,MANUAL
+Pulmonary embolism,i26,MONDO:0005279,pulmonary embolism,5279,pulmonary embolism (disease),ICD-10 via MONDO,,CHECKED
+Pulmonary neoplasm,c34,MONDO:0000376,respiratory system cancer,8903,lung cancer,manual correction,,MANUAL
+SLE,M32,MONDO:0007915,systemic lupus erythematosus,7915,systemic lupus erythematosus (disease),ICD-10 via MONDO,,CHECKED
+Sarcoidosis,d86,MONDO:0019338,sarcoidosis,19338,sarcoidosis,ICD-10 via MONDO,,CHECKED
+Spontaneous pneumothorax,J93,MONDO:0002076,pneumothorax,2076,pneumothorax (disease),manual correction,,MANUAL
+Unstable angina,I20.0,MONDO:0006805,intermediate coronary syndrome,6805,intermediate coronary syndrome,ICD-10 via MONDO,,CHECKED
+Viral pharyngitis,J02.9,MONDO:0020600,acute pharyngitis,20600,acute pharyngitis,ICD-10 via MONDO (parent code),,CHECKED
+Acute COPD exacerbation / infection,j44.1,MONDO:0004795,otitis externa,5002,chronic obstructive pulmonary disease,manual correction,0.63,MANUAL
+Acute otitis media,H66.90,MONDO:0024330,infectious otitis media,24330,infectious otitis media,name match to 'acute otitis media',1.0,CHECKED
+Acute rhinosinusitis,j01,MONDO:0005709,common cold,5961,sinusitis,manual correction,0.82,MANUAL
+Anaphylaxis,T78.0,MONDO:0100053,anaphylaxis,100053,anaphylaxis,name match to 'anaphylaxis',1.0,CHECKED
+Anemia,D64.9,MONDO:0002280,anemia,2280,anemia (disease),name match to 'anemia',1.0,CHECKED
+Atrial fibrillation,I48.91,MONDO:0004981,atrial fibrillation,4981,atrial fibrillation (disease),name match to 'atrial fibrillation',1.0,CHECKED
+Boerhaave,K22.3,MONDO:0022013,Boerhaave syndrome,22013,Boerhaave syndrome,name match to 'boerhaave syndrome',0.67,CHECKED
+Bronchitis,j40,MONDO:0003781,bronchitis,3781_5607_18597,bronchitis,name match to 'bronchitis',1.0,CHECKED
+Chronic rhinosinusitis,j32,MONDO:0006031,chronic rhinosinusitis,6031,chronic rhinosinusitis,name match to 'chronic rhinosinusitis',1.0,CHECKED
+Cluster headache,g44.009,MONDO:0043537,cluster headache syndrome,43537,cluster headache syndrome,name match to 'cluster headache',1.0,CHECKED
+GERD,K21,MONDO:0007186,gastroesophageal reflux disease,7186,gastroesophageal reflux disease,name match to 'gerd',1.0,CHECKED
+HIV (initial infection),B20,MONDO:0023557,infective vaginitis,5109,HIV infectious disease,manual correction,0.75,MANUAL
+Influenza,j11.1,MONDO:0005812,influenza,5812,influenza,name match to 'influenza',1.0,CHECKED
+Inguinal hernia,K40,MONDO:0007721,hiatus hernia,,,no matching disease node; link via phenotype,0.71,PHENOTYPE ONLY
+Larygospasm,J38.5,MONDO:0011728,benign essential blepharospasm,,,no matching disease node; link via phenotype,0.75,PHENOTYPE ONLY
+Localized edema,R60.0,,,,,no matching disease node; link via phenotype,0.86,PHENOTYPE ONLY
+Myocarditis,I51.4,MONDO:0004496,myocarditis,4496,myocarditis,name match to 'myocarditis',1.0,CHECKED
+PSVT,I47.1,,,,,no matching disease node; link via phenotype,0.75,PHENOTYPE ONLY
+Panic attack,f41,MONDO:0005068,myocardial infarction,44141_44144,panic disorder without or with agoraphobia,manual correction,0.67,MANUAL
+Pericarditis,I30,MONDO:0005904,pericarditis,5904,pericarditis (disease),name match to 'pericarditis',1.0,CHECKED
+Pneumonia,"j17, j18",MONDO:0005249,pneumonia,5249,pneumonia,name match to 'pneumonia',1.0,CHECKED
+Scombroid food poisoning,T61.1,MONDO:0005971,staphyloenterotoxemia,,,no matching disease node; link via phenotype,0.68,PHENOTYPE ONLY
+Spontaneous rib fracture,S22.9,MONDO:0005315,bone fracture,5315,bone fracture,manual correction,0.65,MANUAL
+Stable angina,I20.9,MONDO:0006805,intermediate coronary syndrome,,,no disease node in PrimeKG,0.93,PHENOTYPE ONLY
+Tuberculosis,a15,MONDO:0018076,tuberculosis,18076,tuberculosis,name match to 'tuberculosis',1.0,CHECKED
+URTI,j06.9,MONDO:0002122,neuritis,4867,upper respiratory tract disease,manual correction,0.67,MANUAL
+Whooping cough,A37,MONDO:0005077,pertussis,5077,pertussis,name match to 'whooping cough',1.0,CHECKED
