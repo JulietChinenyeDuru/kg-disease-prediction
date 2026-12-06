@@ -1,0 +1,224 @@
+evidence_code,decision,target_labels,reason
+E_0,MAP,Recurrent viral infections;Viral infection,recent viral infection
+E_102,MAP,Hypertension,high blood pressure
+E_105,MAP,Angina pectoris;Myocardial infarction;Chest pain,heart attack or angina
+E_106,KEEP,,
+E_107,MAP,Stroke;Cerebrovascular accident,stroke (current match too specific)
+E_109,KEEP,,
+E_113,MAP,Chronic kidney disease,was wrongly matched to liver failure
+E_116,MAP,Rhinitis,recent cold (was wrongly matched to cold urticaria)
+E_118,KEEP,,
+E_119,KEEP,,
+E_12,KEEP,,
+E_120,KEEP,,
+E_121,KEEP,,
+E_123,KEEP,,
+E_125,KEEP,,
+E_126,KEEP,,
+E_139,KEEP,,
+E_185,NONE,,head trauma is a trigger modifier not a phenotype
+E_19,KEEP,,
+E_20,KEEP,,
+E_21,KEEP,,
+E_31,KEEP,,
+E_47,KEEP,,
+E_5,KEEP,,
+E_6,KEEP,,
+E_69,MAP,Diabetes mellitus,diabetes (was type I only)
+E_72,KEEP,,
+E_78,KEEP,,
+E_80,KEEP,,
+E_81,MAP,Anxiety,chronic anxiety (was matched to 'Chronic')
+E_98,MAP,Hiatus hernia,hiatal hernia (was generic hernia)
+E_103,MAP,Anosmia;Hyposmia,lost sense of smell
+E_136,MAP,Pruritus,itching (was matched to 'Severe')
+E_14,KEEP,,
+E_144,KEEP,,
+E_156,KEEP,,
+E_161,KEEP,,
+E_162,KEEP,,
+E_181,KEEP,,
+E_182,KEEP,,
+E_188,KEEP,,
+E_201,KEEP,,
+E_202,KEEP,,
+E_216,NONE,,pain modifier (was wrongly matched to fetal movement)
+E_38,KEEP,,
+E_45,KEEP,,
+E_50,KEEP,,
+E_54,NONE,,pain description modifier
+E_55,MAP,Pain,presence of pain
+E_56,NONE,,pain intensity modifier
+E_65,KEEP,,
+E_83,KEEP,,
+E_84,MAP,Limb muscle weakness;Muscle weakness,weakness in arms and legs
+E_9,KEEP,,
+E_94,KEEP,,
+E_97,KEEP,,
+E_10,NONE,,medication risk factor
+E_100,NONE,,medication risk factor
+E_110,NONE,,immobility risk factor
+E_138,NONE,,fibromyalgia is a disease not a phenotype
+E_146,NONE,,medication risk factor
+E_15,NONE,,medication risk factor
+E_16,MAP,Anxiety,feeling anxious
+E_160,NONE,,birth history risk factor
+E_167,NONE,,pregnancy status
+E_17,NONE,,ethnicity
+E_183,NONE,,place of residence
+E_187,NONE,,food exposure
+E_189,NONE,,exposure risk factor
+E_195,NONE,,place of residence
+E_198,NONE,,occupation
+E_199,NONE,,occupation
+E_200,NONE,,occupation
+E_209,NONE,,vaccination status
+E_213,NONE,,medication risk factor
+E_222,NONE,,exposure risk factor
+E_226,NONE,,general allergy tendency
+E_227,MAP,Immunodeficiency,immunosuppressed
+E_29,NONE,,family history
+E_3,MAP,Pericarditis,past pericarditis
+E_35,NONE,,lifestyle
+E_44,NONE,,medication risk factor
+E_48,NONE,,household size
+E_49,NONE,,exposure risk factor
+E_73,NONE,,exposure risk factor
+E_79,NONE,,smoking status
+E_8,NONE,,treatment status
+E_111,MAP,Anxiety,fear of dying
+E_128,MAP,Laryngospasm,brief suffocation with inability to breathe or speak
+E_140,MAP,Melena,black stools
+E_171,MAP,Depersonalization;Derealization,feeling detached
+E_174,MAP,Weight loss,weight loss or appetite loss
+E_175,MAP,Malaise;Fatigue,fatigue and general discomfort
+E_178,MAP,Bruising susceptibility;Abnormal bleeding,unusual bleeding or bruising
+E_210,MAP,Hematemesis,vomiting blood
+E_215,NONE,,symptom timing modifier
+E_217,MAP,Orthopnea,worse lying down and better sitting up
+E_64,MAP,Exertional dyspnea;Dyspnea,breathless on minimal effort
+E_89,MAP,Fatigue,constant fatigue
+E_1,MAP,Otitis media;Recurrent otitis media,treated for ear infection
+E_101,MAP,Asthma,hospitalised for asthma
+E_104,MAP,Hypertension,high blood pressure
+E_108,NONE,,vague circulation problem
+E_11,NONE,,breastfeeding history
+E_115,NONE,,sexual risk factor
+E_124,MAP,Asthma,asthma or bronchodilator use (was wrongly matched to nicotine addiction)
+E_137,NONE,,surgical history
+E_141,NONE,,menstrual history
+E_142,NONE,,family history
+E_143,NONE,,lifestyle
+E_147,NONE,,treatment history
+E_149,NONE,,medication risk factor
+E_153,KEEP,,
+E_158,MAP,Abnormality of the endocrine system,endocrine disease
+E_165,NONE,,family history
+E_18,NONE,,cystic fibrosis is a disease not a phenotype
+E_184,NONE,,medication risk factor
+E_186,MAP,Obstructive sleep apnea;Sleep apnea,obstructive sleep apnoea (was central)
+E_191,NONE,,smoking status
+E_196,NONE,,surgical history
+E_197,MAP,Nephrotic syndrome;Proteinuria,kidney protein loss
+E_2,KEEP,,
+E_204,NONE,,travel history
+E_207,NONE,,place of residence
+E_208,MAP,Decreased body weight,underweight (was wrongly matched to profound intellectual disability)
+E_22,KEEP,,
+E_223,NONE,,family history
+E_224,NONE,,family history
+E_225,NONE,,family history
+E_24,MAP,Anemia,past anaemia
+E_25,NONE,,family history
+E_26,NONE,,family history
+E_27,NONE,,infection history
+E_28,NONE,,family history
+E_34,MAP,Neoplasm,active cancer
+E_37,MAP,Neoplasm,metastatic cancer
+E_4,KEEP,,
+E_40,NONE,,exposure risk factor
+E_41,NONE,,exposure risk factor
+E_46,MAP,Asthma,asthma attacks (was wrongly matched to atonic seizure)
+E_60,NONE,,lifestyle
+E_61,NONE,,drug use risk factor
+E_62,NONE,,drug use risk factor
+E_7,NONE,,lifestyle
+E_70,KEEP,,
+E_71,MAP,Hypercholesterolemia,high cholesterol
+E_86,NONE,,family history
+E_87,NONE,,family history
+E_95,MAP,Parkinsonism,Parkinson's disease (was wrongly matched to Graves disease)
+E_99,KEEP,,
+E_112,MAP,Stridor,noisy breathing on inhaling
+E_114,KEEP,,
+E_127,MAP,Epiphora,excessive tears (was wrongly matched to absent tears)
+E_129,MAP,Skin rash,skin lesions or redness
+E_13,NONE,,symptom course modifier
+E_130,NONE,,rash colour modifier
+E_131,MAP,Skin peeling;Desquamation,peeling lesions
+E_132,NONE,,rash swelling modifier
+E_133,NONE,,location modifier
+E_134,NONE,,pain intensity modifier
+E_135,NONE,,lesion size modifier
+E_145,MAP,Menorrhagia,heavy or long periods
+E_148,MAP,Nausea,nausea
+E_150,NONE,,bowel function modifier
+E_151,MAP,Edema,swelling (was wrongly matched to hemiplegia)
+E_152,NONE,,location modifier
+E_154,MAP,Pallor,pale skin
+E_155,KEEP,,
+E_157,MAP,Paresthesia,tingling in limbs and around mouth
+E_159,KEEP,,
+E_163,MAP,Vaginal discharge;Abnormal vaginal discharge,vaginal discharge
+E_164,MAP,Arrhythmia,irregular heartbeat (was wrongly matched to cardiac arrest)
+E_166,MAP,Vomiting,vomiting after coughing
+E_168,KEEP,,
+E_169,MAP,Pruritus,itchy nose or throat
+E_170,MAP,Ocular pruritus;Pruritus,itchy eyes
+E_172,MAP,Ptosis,difficulty raising eyelids
+E_173,MAP,Heartburn;Pyrosis;Gastroesophageal reflux,burning from stomach to throat
+E_176,MAP,Muscle weakness,weakness or paralysis in limbs or face
+E_177,KEEP,,
+E_179,MAP,Hematochezia,red blood in stool
+E_180,MAP,Oculogyric crisis;Ophthalmoparesis,cannot control eye direction
+E_190,MAP,Sialorrhea;Drooling,excess saliva
+E_192,MAP,Torticollis,neck spasm turning head
+E_193,KEEP,,
+E_194,MAP,Inspiratory stridor;Stridor,high-pitched sound breathing in
+E_203,KEEP,,
+E_205,MAP,Trismus,cannot open mouth
+E_206,MAP,Oral ulcer,mouth ulcers
+E_211,MAP,Vomiting,repeated vomiting
+E_212,KEEP,,
+E_214,KEEP,,
+E_218,NONE,,exertion modifier
+E_219,NONE,,timing modifier
+E_220,MAP,Pleuritic chest pain;Chest pain,pain worse on deep breathing
+E_221,NONE,,pain trigger modifier
+E_23,MAP,Sleep apnea,stops breathing while asleep
+E_30,KEEP,,
+E_32,KEEP,,
+E_33,NONE,,pain position modifier
+E_39,KEEP,,
+E_42,KEEP,,
+E_43,MAP,Seizure,loss of consciousness with muscle contractions
+E_51,MAP,Diarrhea,diarrhoea
+E_52,KEEP,,
+E_53,MAP,Pain,presence of pain
+E_57,NONE,,pain radiation modifier
+E_58,NONE,,pain location modifier
+E_59,NONE,,pain onset modifier
+E_63,MAP,Dysarthria,difficulty articulating words
+E_66,KEEP,,
+E_67,MAP,Paroxysmal nocturnal dyspnea;Dyspnea,breathlessness waking at night
+E_74,MAP,Conjunctival hyperemia;Red eye,red eyes
+E_75,KEEP,,
+E_76,MAP,Lightheadedness;Dizziness;Vertigo,lightheaded
+E_77,MAP,Productive cough;Cough,cough with sputum
+E_82,MAP,Presyncope;Lightheadedness;Dizziness,about to faint
+E_88,KEEP,,
+E_90,MAP,Fatigable weakness;Muscle weakness,weakness worse with fatigue
+E_91,KEEP,,
+E_92,MAP,Flushing,red cheeks (was wrongly matched to protanomaly)
+E_93,MAP,Paresthesia,tingling in feet
+E_96,MAP,Weight gain;Increased body weight,weight gain (was matched to weight loss)
