@@ -1,0 +1,50 @@
+ddxplus_disease,hsdn_disease,symptom_links
+HIV (initial infection),HIV Infections,187
+SLE,"Lupus Erythematosus, Systemic",180
+Pulmonary neoplasm,Lung Neoplasms,175
+Possible NSTEMI / STEMI,Myocardial Infarction,157
+Bronchospasm / acute asthma exacerbation,Asthma,156
+Sarcoidosis,Sarcoidosis,147
+Acute dystonic reactions,Dystonia,133
+Anemia,Anemia,129
+URTI,Respiratory Tract Infections,128
+Pneumonia,Pneumonia,122
+Pancreatic neoplasm,Pancreatic Neoplasms,120
+Myasthenia gravis,Myasthenia Gravis,117
+Influenza,"Influenza, Human",109
+GERD,Gastroesophageal Reflux,106
+Pulmonary embolism,Pulmonary Embolism,105
+Atrial fibrillation,Atrial Fibrillation,101
+Acute otitis media,Otitis Media,97
+Anaphylaxis,Anaphylaxis,94
+Acute pulmonary edema,Pulmonary Edema,93
+Tuberculosis,Tuberculosis,91
+Stable angina,Angina Pectoris,89
+Guillain-Barré syndrome,Guillain-Barre Syndrome,86
+Acute COPD exacerbation / infection,"Pulmonary Disease, Chronic Obstructive",84
+Chronic rhinosinusitis,Sinusitis,82
+Acute rhinosinusitis,Sinusitis,82
+Viral pharyngitis,Pharyngitis,81
+Panic attack,Panic Disorder,80
+Myocarditis,Myocarditis,69
+Spontaneous pneumothorax,Pneumothorax,68
+Bronchitis,Bronchitis,68
+Scombroid food poisoning,Foodborne Diseases,61
+Cluster headache,Cluster Headache,61
+Localized edema,Angioedema,60
+Allergic sinusitis,"Rhinitis, Allergic, Seasonal",58
+Pericarditis,Pericarditis,49
+PSVT,"Tachycardia, Supraventricular",47
+Larygospasm,Laryngismus,44
+Acute laryngitis,Laryngitis,43
+Whooping cough,Whooping Cough,42
+Unstable angina,"Angina, Unstable",41
+Chagas,Chagas Disease,41
+Spontaneous rib fracture,Rib Fractures,40
+Boerhaave,Esophageal Perforation,39
+Inguinal hernia,"Hernia, Inguinal",39
+Bronchiectasis,Bronchiectasis,37
+Bronchiolitis,Bronchiolitis,22
+Epiglottitis,Epiglottitis,16
+Croup,Croup,12
+Ebola,"Hemorrhagic Fever, Ebola",6
