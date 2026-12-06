@@ -1,0 +1,81 @@
+evidence_code,hsdn_symptoms
+E_103,Olfaction Disorders
+E_136,Pruritus
+E_14,Chest Pain
+E_144,Pain
+E_156,Facial Paralysis
+E_161,Anorexia
+E_162,Weight Loss
+E_188,"Jaundice, Obstructive"
+E_201,Cough
+E_202,Cough;Respiratory Sounds
+E_38,Facial Pain
+E_45,Hemoptysis
+E_55,Pain
+E_53,Pain
+E_83,Muscle Weakness
+E_84,Muscle Weakness;Paresis
+E_94,Chills
+E_128,Dyspnea
+E_171,Perceptual Disorders
+E_174,Weight Loss;Anorexia
+E_175,Fatigue;Asthenia
+E_178,Ecchymosis;Purpura
+E_210,Hematemesis
+E_217,Dyspnea
+E_64,Dyspnea
+E_89,Fatigue;Sleep Disorders
+E_112,Respiratory Sounds
+E_127,Eye Manifestations
+E_129,Skin Manifestations
+E_131,Skin Manifestations
+E_148,Nausea;Vomiting
+E_150,Constipation
+E_151,Edema
+E_154,Pallor
+E_157,Paresthesia
+E_159,Unconsciousness;Syncope
+E_166,Vomiting;Cough
+E_168,Dystonia
+E_169,Pruritus
+E_170,Pruritus;Eye Manifestations
+E_172,Eye Manifestations
+E_173,Heartburn
+E_176,Paralysis;Muscle Weakness;Hemiplegia
+E_177,Paresthesia;Hypesthesia
+E_180,Ophthalmoplegia
+E_192,Torticollis;Spasm
+E_193,Spasm
+E_194,Respiratory Sounds
+E_203,Cough
+E_205,Trismus
+E_206,Oral Manifestations
+E_211,Vomiting
+E_212,Hoarseness;Dysphonia
+E_214,Respiratory Sounds
+E_220,Chest Pain
+E_23,Apnea;Snoring
+E_30,Flatulence
+E_32,Anorexia
+E_39,Confusion
+E_43,Seizures;Unconsciousness
+E_51,Diarrhea
+E_52,Diplopia
+E_63,Dysarthria
+E_66,Dyspnea
+E_67,"Dyspnea, Paroxysmal"
+E_74,Eye Manifestations
+E_75,Dyspnea
+E_76,Dizziness
+E_77,Cough
+E_82,Dizziness;Syncope
+E_88,Fatigue;Lethargy
+E_90,Muscle Weakness;Fatigue
+E_91,Fever
+E_92,Flushing
+E_93,Paresthesia
+E_96,Weight Gain
+E_105,Angina Pectoris;Chest Pain
+E_70,Overweight;Obesity
+E_208,Thinness
+E_186,Apnea;Snoring
