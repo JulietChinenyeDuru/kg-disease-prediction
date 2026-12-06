@@ -1,0 +1,50 @@
+disease,ddxplus_items,linked_items,kg_supported,coverage_%
+Cluster headache,14,6,0.0,0.0
+Boerhaave,13,7,0.0,0.0
+Spontaneous rib fracture,17,10,0.0,0.0
+HIV (initial infection),29,14,0.0,0.0
+Viral pharyngitis,17,7,0.0,0.0
+Epiglottitis,20,11,0.0,0.0
+Anaphylaxis,28,15,0.0,0.0
+Whooping cough,8,5,0.0,0.0
+Croup,10,7,0.0,0.0
+Acute laryngitis,15,6,0.0,0.0
+Atrial fibrillation,14,12,0.0,0.0
+Guillain-Barré syndrome,10,9,0.0,0.0
+SLE,24,11,0.0,0.0
+Myocarditis,16,9,0.0,0.0
+Allergic sinusitis,10,5,0.0,0.0
+Bronchiectasis,13,10,0.0,0.0
+Pulmonary embolism,19,9,0.0,0.0
+URTI,20,9,0.0,0.0
+Bronchitis,19,10,0.0,0.0
+Acute otitis media,14,7,0.0,0.0
+Unstable angina,24,13,0.0,0.0
+Acute COPD exacerbation / infection,13,8,0.0,0.0
+Panic attack,27,18,0.0,0.0
+Acute pulmonary edema,21,12,0.0,0.0
+Pancreatic neoplasm,27,14,0.0,0.0
+Possible NSTEMI / STEMI,23,13,0.0,0.0
+Pulmonary neoplasm,18,8,0.0,0.0
+Bronchiolitis,13,7,0.0,0.0
+Chronic rhinosinusitis,20,12,0.0,0.0
+Acute rhinosinusitis,22,13,0.0,0.0
+Pneumonia,39,24,0.0,0.0
+Influenza,27,15,0.0,0.0
+Anemia,24,14,1.0,7.1
+GERD,20,11,1.0,9.1
+Spontaneous pneumothorax,17,8,1.0,12.5
+Pericarditis,14,8,1.0,12.5
+Acute dystonic reactions,12,8,2.0,25.0
+Ebola,13,10,4.0,40.0
+Tuberculosis,12,9,4.0,44.4
+Sarcoidosis,23,11,5.0,45.5
+Chagas,17,10,6.0,60.0
+Bronchospasm / acute asthma exacerbation,13,8,5.0,62.5
+Myasthenia gravis,11,9,7.0,77.8
+Inguinal hernia,22,8,,
+PSVT,17,7,,
+Scombroid food poisoning,17,10,,
+Larygospasm,7,4,,
+Localized edema,25,14,,
+Stable angina,20,10,,
